@@ -1,0 +1,40 @@
+2026-01-08 23:26:53,726 - PacketSniffer - INFO - Packet sniffing started on eth0
+2026-01-08 23:26:53,726 - PacketSniffer - ERROR - Sniffing error: [Errno 1] Operation not permitted
+2026-01-08 23:26:53,727 - Main - INFO - Starting SNMP Polling cycle...
+2026-01-08 23:26:53,727 - Main - INFO - System Started. Press Ctrl+C to stop.
+2026-01-08 23:26:53,727 - SNMPCollector - INFO - Polling ARP table from 192.168.1.1...
+2026-01-08 23:26:53,728 - SNMPCollector - ERROR - SNMP Walk Exception: name 'nextCmd' is not defined
+2026-01-08 23:26:53,728 - SNMPCollector - INFO - Polling MAC Address table from 192.168.1.1...
+2026-01-08 23:26:53,728 - SNMPCollector - ERROR - SNMP Walk Exception: name 'nextCmd' is not defined
+2026-01-08 23:26:53,730 - BaselineManager - INFO - Baseline snapshot created with 0 devices.
+2026-01-08 23:26:53,730 - Main - INFO - SNMP Polling cycle complete.
+2026-01-08 23:27:19,678 - PacketSniffer - INFO - Packet sniffing started on eth0
+2026-01-08 23:27:19,679 - PacketSniffer - ERROR - Sniffing error: [Errno 1] Operation not permitted
+2026-01-08 23:27:19,679 - Main - INFO - Starting SNMP Polling cycle...
+2026-01-08 23:27:19,679 - Main - INFO - System Started. Press Ctrl+C to stop.
+2026-01-08 23:27:19,679 - SNMPCollector - INFO - Polling ARP table from 192.168.1.1...
+2026-01-08 23:27:19,680 - SNMPCollector - ERROR - SNMP Walk Exception: name 'nextCmd' is not defined
+2026-01-08 23:27:19,680 - SNMPCollector - INFO - Polling MAC Address table from 192.168.1.1...
+2026-01-08 23:27:19,680 - SNMPCollector - ERROR - SNMP Walk Exception: name 'nextCmd' is not defined
+2026-01-08 23:27:19,682 - BaselineManager - INFO - Baseline snapshot created with 0 devices.
+2026-01-08 23:27:19,683 - Main - INFO - SNMP Polling cycle complete.
+2026-01-08 23:29:20,427 - PacketSniffer - INFO - Packet sniffing started on eth0
+2026-01-08 23:29:20,427 - PacketSniffer - ERROR - Sniffing error: [Errno 1] Operation not permitted
+2026-01-08 23:29:20,428 - Main - INFO - Starting SNMP Polling cycle...
+2026-01-08 23:29:20,428 - Main - INFO - System Started. Press Ctrl+C to stop.
+2026-01-08 23:29:20,428 - SNMPCollector - INFO - Polling ARP table from 192.168.1.1...
+2026-01-08 23:29:20,591 - SNMPCollector - ERROR - SNMP Walk Exception: Please call .create() to construct UdpTransportTarget object
+2026-01-08 23:29:20,592 - SNMPCollector - INFO - Polling MAC Address table from 192.168.1.1...
+2026-01-08 23:29:20,729 - SNMPCollector - ERROR - SNMP Walk Exception: Please call .create() to construct UdpTransportTarget object
+2026-01-08 23:29:20,732 - BaselineManager - INFO - Baseline snapshot created with 0 devices.
+2026-01-08 23:29:20,732 - Main - INFO - SNMP Polling cycle complete.
+2026-01-08 23:29:45,017 - PacketSniffer - ERROR - Sniffing error: [Errno 1] Operation not permitted
+2026-01-08 23:29:45,017 - PacketSniffer - INFO - Packet sniffing started on eth0
+2026-01-08 23:29:45,017 - Main - INFO - Starting SNMP Polling cycle...
+2026-01-08 23:29:45,018 - Main - INFO - System Started. Press Ctrl+C to stop.
+2026-01-08 23:29:45,018 - SNMPCollector - INFO - Polling ARP table from 192.168.1.1...
+2026-01-08 23:29:51,343 - SNMPCollector - ERROR - SNMP Error: No SNMP response received before timeout
+2026-01-08 23:29:51,345 - SNMPCollector - INFO - Polling MAC Address table from 192.168.1.1...
+2026-01-08 23:29:57,658 - SNMPCollector - ERROR - SNMP Error: No SNMP response received before timeout
+2026-01-08 23:29:57,663 - BaselineManager - INFO - Baseline snapshot created with 0 devices.
+2026-01-08 23:29:57,663 - Main - INFO - SNMP Polling cycle complete.

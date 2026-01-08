@@ -1,0 +1,5 @@
+pyyaml
+scapy
+pysnmp
+schedule
+colorama

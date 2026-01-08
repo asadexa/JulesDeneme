@@ -1,0 +1,30 @@
+# Network Threat Visibility & Anomaly Detection System Configuration
+
+general:
+  interface: "eth0"  # Interface to listen on
+  log_level: "INFO"
+  log_file: "logs/system.log"
+  db_path: "data/network_baseline.db"
+
+snmp:
+  community: "public"
+  version: 2  # 1, 2, or 3
+  poll_interval: 300  # Seconds (5 minutes)
+  targets:
+    - "192.168.1.1"  # Example Switch/Router IP
+
+thresholds:
+  arp_packet_rate: 10  # Max ARP requests per second from a single host
+  syn_packet_rate: 20  # Max SYN packets per second from a single host
+  new_mac_confidence: 0.8  # Confidence level for new MAC alert
+  port_scan_distinct_ports: 15 # Number of distinct ports hit in a time window
+
+whitelist:
+  mac_addresses:
+    - "00:11:22:33:44:55" # Example Trusted Device
+    - "AA:BB:CC:DD:EE:FF"
+
+features:
+  enable_snmp_discovery: true
+  enable_packet_sniffing: true
+  enable_active_baseline: true
