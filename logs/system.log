@@ -38,3 +38,10 @@
 2026-01-08 23:29:57,658 - SNMPCollector - ERROR - SNMP Error: No SNMP response received before timeout
 2026-01-08 23:29:57,663 - BaselineManager - INFO - Baseline snapshot created with 0 devices.
 2026-01-08 23:29:57,663 - Main - INFO - SNMP Polling cycle complete.
+2026-01-09 00:05:54,077 - PacketSniffer - INFO - Packet sniffing started on eth0
+2026-01-09 00:05:54,078 - PacketSniffer - ERROR - Sniffing error: [Errno 1] Operation not permitted
+2026-01-09 00:05:54,079 - Main - INFO - Starting SNMP Polling cycle...
+2026-01-09 00:05:54,080 - Main - INFO - System Started. Press Ctrl+C to stop.
+2026-01-09 00:05:54,081 - SNMPCollector - INFO - Polling ARP table from 192.168.1.1...
+2026-01-09 00:06:00,493 - SNMPCollector - ERROR - SNMP Error: No SNMP response received before timeout
+2026-01-09 00:06:00,496 - SNMPCollector - INFO - Polling MAC Address table from 192.168.1.1...

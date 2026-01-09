@@ -25,6 +25,20 @@ class AnomalyEngine:
             ip = entry['ip']
             mac = entry['mac']
 
+            # Check for IP Conflict (IP Spoofing) - Same IP, Different MAC
+            existing_device = self.baseline_manager.get_device_by_ip(ip)
+            if existing_device and existing_device['mac_address'] != mac:
+                 self.alert_manager.generate_alert(
+                    alert_type="IP_CONFLICT",
+                    severity="HIGH",
+                    details={
+                        "conflicting_ip": ip,
+                        "existing_mac": existing_device['mac_address'],
+                        "new_mac": mac,
+                        "msg": "Two devices claiming same IP (Potential IP Spoofing)"
+                    }
+                )
+
             # Check Baseline
             result = self.baseline_manager.update_device(mac, ip=ip)
 
@@ -44,6 +58,12 @@ class AnomalyEngine:
                         alert_type="IP_CHANGE",
                         severity="LOW",
                         details={"source_mac": mac, "old_ip": change['old'], "new_ip": change['new']}
+                    )
+                if change['field'] == 'vlan':
+                    self.alert_manager.generate_alert(
+                        alert_type="VLAN_CHANGE",
+                        severity="MEDIUM",
+                        details={"source_mac": mac, "old_vlan": change['old'], "new_vlan": change['new']}
                     )
 
         # 2. Rogue Device Detection (Logic: MAC not in baseline/whitelist) is implicitly handled by 'is_new' above.
